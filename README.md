@@ -13,6 +13,15 @@ npm run dev
 - `npm start`: executa el servidor de producció després de compilar.
 - `npm run preview`: previsualitza la compilació.
 - `npm run typecheck`: comprova els tipus de TypeScript.
+- `npm run lint`: comprova JavaScript i TypeScript amb ESLint, sense avisos permesos.
+- `npm run lint:fix`: corregeix els problemes que ESLint pot resoldre automàticament.
+- `npm run format`: aplica Prettier al codi, HTML, SCSS, JSON i Markdown.
+- `npm run format:check`: comprova el format sense modificar fitxers.
+- `npm run check`: executa ESLint, la comprovació de format i els tipus.
+
+ESLint utilitza la configuració recomanada de `typescript-eslint` i `eslint-config-prettier`
+per evitar conflictes amb Prettier. TypeScript es manté a la branca 6.0 compatible amb
+`typescript-eslint`. Els fitxers generats i els certificats locals s'exclouen de les comprovacions.
 
 `/` carrega el client TypeScript i SCSS. `/exemple` genera HTML al servidor amb Eta.
 Els plugins de transformació es poden afegir a `vite.config.ts`.

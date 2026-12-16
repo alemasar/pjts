@@ -4,13 +4,23 @@ import { nitro } from 'nitro/vite'
 
 export default defineConfig(({ command, isPreview }) => ({
   plugins: [nitro()],
-  server: command === 'serve' && !isPreview ? {
-    host: '127.0.0.1',
-    port: 443,
-    strictPort: true,
-    https: {
-      cert: readFileSync(new URL('./.certs/gamerize.alemasar.com.pem', import.meta.url)),
-      key: readFileSync(new URL('./.certs/gamerize.alemasar.com-key.pem', import.meta.url)),
-    },
-  } : undefined,
+  server:
+    command === 'serve' && !isPreview
+      ? {
+          host: '127.0.0.1',
+          port: 443,
+          strictPort: true,
+          https: {
+            cert: readFileSync(
+              new URL('./.certs/gamerize.alemasar.com.pem', import.meta.url),
+            ),
+            key: readFileSync(
+              new URL(
+                './.certs/gamerize.alemasar.com-key.pem',
+                import.meta.url,
+              ),
+            ),
+          },
+        }
+      : undefined,
 }))

@@ -4,7 +4,8 @@ import { Eta } from 'eta'
 const eta = new Eta({ autoEscape: true })
 
 export default defineHandler(() => {
-  const html = eta.renderString(`<!doctype html>
+  const html = eta.renderString(
+    `<!doctype html>
 <html lang="ca">
   <head>
     <meta charset="UTF-8">
@@ -16,7 +17,9 @@ export default defineHandler(() => {
     <p>HTML generat al servidor amb escapament automàtic.</p>
     <a href="/">Tornar</a>
   </body>
-</html>`, { title: 'Nitro + Eta' })
+</html>`,
+    { title: 'Nitro + Eta' },
+  )
 
   return new Response(html, {
     headers: { 'Content-Type': 'text/html; charset=utf-8' },

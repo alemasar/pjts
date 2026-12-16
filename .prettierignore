@@ -1,0 +1,8 @@
+node_modules/
+.output/
+.nitro/
+dist/
+.certs/
+package-lock.json
+.env
+.env.*
