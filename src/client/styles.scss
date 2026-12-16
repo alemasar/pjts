@@ -1,0 +1,10 @@
+$accent: #2456a6;
+
+body {
+  font-family: system-ui, sans-serif;
+  margin: 3rem auto;
+  max-width: 60rem;
+  padding: 0 1rem;
+
+  a { color: $accent; }
+}
