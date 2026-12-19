@@ -1,0 +1,55 @@
+<section class="grid-demo" aria-labelledby="grid-demo-title">
+  <header class="grid-demo__header">
+    <p class="grid-demo__eyebrow">Cat &middot; Taula din&agrave;mica</p>
+    <h1 id="grid-demo-title">
+      Una taula que s'adapta a la configuraci&oacute;
+    </h1>
+    <p>
+      Tria el nombre de files i columnes i activa o desactiva les cel&middot;les
+      combinades.
+    </p>
+  </header>
+  <form class="grid-demo__controls" data-grid-controls>
+    <label
+      >Files
+      <input
+        type="number"
+        name="rows"
+        min="1"
+        max="20"
+        step="1"
+        value="4"
+        required
+    /></label>
+    <label
+      >Columnes
+      <input
+        type="number"
+        name="columns"
+        min="1"
+        max="20"
+        step="1"
+        value="4"
+        required
+    /></label>
+    <label class="grid-demo__checkbox"
+      ><input type="checkbox" name="merge" checked /> Combinar
+      cel&middot;les</label
+    >
+    <button type="submit">Aplicar</button>
+  </form>
+  <p class="grid-demo__summary" data-grid-summary aria-live="polite"></p>
+  <p class="grid-demo__error" data-grid-error role="alert"></p>
+  <div
+    class="grid-demo__viewport"
+    role="region"
+    aria-label="Taula configurable"
+    tabindex="0"
+    data-grid-table
+  ></div>
+</section>
+<nav class="grid-demo__nav" aria-label="Exemples del projecte">
+  <a href="/usuaris/nou">Ruta fixa</a>
+  <a href="/usuaris/123">Ruta amb par&agrave;metre</a>
+  <a href="/exemple">HTML renderitzat al servidor amb Eta</a>
+</nav>

@@ -1,0 +1,31 @@
+.cat-table {
+  display: grid;
+  grid-template-columns: repeat(var(--cat-columns), minmax(7rem, 1fr));
+  grid-template-rows: repeat(var(--cat-rows), minmax(7rem, auto));
+  gap: var(--cat-gap, 0.4rem);
+  padding: 0.4rem;
+  border: 1px solid #d5dfeb;
+  border-radius: 1rem;
+  background: #f3f6fa;
+  color: #17243b;
+
+  &__row {
+    display: contents;
+  }
+
+  &__cell {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 0.5rem;
+    min-width: 0;
+    padding: 1rem;
+    border-radius: 0.6rem;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+
+    span {
+      font-size: 0.8em;
+    }
+  }
+}

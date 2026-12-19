@@ -2,6 +2,10 @@
 
 Projecte Node.js amb Nitro, Vite, TypeScript, SCSS (Sass) i Eta, sense framework al client.
 
+El framework local [Cat](cat/README.md) viu a `cat/` i proporciona el router
+de fitxers `.cat` de `src/client/`. `index.cat` correspon a l'arrel de cada carpeta
+i `[id].cat` defineix un paràmetre dinàmic. `npm test` comprova la resolució de rutes.
+
 Requereix Node.js 22.22 o superior; es recomana Node.js 24 LTS.
 
 ```sh

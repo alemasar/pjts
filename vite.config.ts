@@ -1,9 +1,10 @@
 import { readFileSync } from 'node:fs'
 import { defineConfig } from 'vite'
 import { nitro } from 'nitro/vite'
+import { cat } from './cat/vite/index.ts'
 
 export default defineConfig(({ command, isPreview }) => ({
-  plugins: [nitro()],
+  plugins: [cat(), nitro()],
   server:
     command === 'serve' && !isPreview
       ? {

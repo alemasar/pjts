@@ -1,0 +1,4 @@
+<h1>Usuari</h1>
+<p>Identificador: <span data-user-id></span></p>
+<a href="/usuaris/nou">Nou usuari</a>
+<a href="/">Tornar</a>

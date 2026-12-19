@@ -17,7 +17,11 @@ export default defineConfig([
     languageOptions: { globals: globals.node },
   },
   {
-    files: ['src/client/**/*.ts'],
+    files: ['cat/vite/**/*.ts'],
+    languageOptions: { globals: globals.node },
+  },
+  {
+    files: ['src/client/**/*.ts', 'cat/**/*.ts'],
     languageOptions: { globals: globals.browser },
   },
   prettier,
